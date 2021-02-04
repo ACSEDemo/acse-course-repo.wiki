@@ -6,7 +6,7 @@ This lab is not worth any marks but it goes through the process of setting up th
     * [get your github id](https://github.com)
     * You will use the same github account throughout this course and beyond.  Pick a userid that you can be ok with professionally.
 
-2. Once you have your github id, go to ..... to create your private repository for the labs in this course course.  **FOR YOUR TEAM NAME USE YOUR REAL NAME. This is needed to find you in the grading roster.**. 
+2. Once you have your github id, go to https://classroom.github.com/g/hdaXAKLc to create your private repository for the labs in this course course.  **FOR YOUR TEAM NAME USE YOUR REAL NAME. This is needed to find you in the grading roster.**. 
 
 ![](https://scs.senecac.on.ca/~catherine.leung/img/lab0.jpg)
 
