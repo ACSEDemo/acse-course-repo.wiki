@@ -32,7 +32,7 @@ Creating the Assignment
     * When I use it for individual assignments I have them put in their full names
     * For group assignments... if their names are long and lots of team members, it can break github classroom so I had them use school email names.  As long as you can find them, its fine.
 
-Fill in the form, including starter files.  There is an autograder.. but requires use of github actions.. beyond scope of this talk.
+Fill in the forms as needed
 
 Give link to students with [instructions](instructions) on how to set up team name and whatever else you want
 
